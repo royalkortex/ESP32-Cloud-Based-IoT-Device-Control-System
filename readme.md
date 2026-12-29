@@ -392,6 +392,6 @@ The app adapts to all screen sizes:
 
 ## 👤 Author
 
-Ivgeny Tokarzhevsky
+Alberto Perfecto
 Full-stack IoT developer, hardware designer, and embedded software engineer.
 This dashboard and firmware are both custom-built from scratch.
